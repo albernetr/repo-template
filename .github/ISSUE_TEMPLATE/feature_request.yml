@@ -1,0 +1,40 @@
+name: Feature request
+about: Sugiere una mejora o nueva funcionalidad.
+title: "[FEATURE] "
+labels: enhancement
+assignees: ''
+
+body:
+  - type: input
+    id: title
+    attributes:
+      label: "Título"
+      description: "Resumen corto de la funcionalidad propuesta"
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: "Motivación y objetivo"
+      description: "Por qué es importante y cuál problema resuelve"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Descripción técnica"
+      description: "Descripción de alto nivel de la solución propuesta"
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "Criterios de aceptación"
+      description: "Qué debe cumplirse para considerar la tarea completada"
+
+  - type: checkbox
+    id: impacts
+    attributes:
+      label: "Áreas afectadas"
+      options:
+        - Backend
+        - Frontend
+        - Docs
+        - CI

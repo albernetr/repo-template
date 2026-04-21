@@ -1,0 +1,15 @@
+# CODEOWNERS
+# Syntax: <pattern> <owner>
+# See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default reviewers for all changes
+* @your-org/team-backend
+
+# Docs owned by docs team
+/docs/ @your-org/docs-team
+
+# Skills and automation owned by DevEx
+.github/skills/ @your-org/devex
+
+# CI workflows owned by platform/ci
+.github/workflows/ @your-org/ci-team

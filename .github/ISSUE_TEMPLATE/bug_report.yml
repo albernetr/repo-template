@@ -1,0 +1,41 @@
+name: Bug report
+about: Reporta un bug reproducible para que podamos resolverlo más rápido.
+title: "[BUG] "
+labels: bug
+assignees: ''
+
+body:
+  - type: input
+    id: title
+    attributes:
+      label: "Título"
+      description: "Resumen corto del problema"
+      placeholder: "Ej: Error al guardar usuario"
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Pasos para reproducir"
+      description: "Lista paso a paso para reproducir el bug"
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Comportamiento esperado"
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Comportamiento observado"
+
+  - type: input
+    id: environment
+    attributes:
+      label: "Entorno"
+      description: "SO, versión de Node, navegador, etc. (si aplica)"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs / mensajes de error" 
+      description: "Pegar output relevante o stack traces"
